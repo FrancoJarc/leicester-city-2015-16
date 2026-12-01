@@ -19,6 +19,12 @@ Para responderla se realizó un análisis exploratorio de datos con Python y Pan
 
 ![Puntos esperados y obtenidos](images/puntos_esperados_vs_reales.png)
 
+### 📈 Dashboard interactivo
+
+👉 **[Ver el dashboard en Tableau Public](https://public.tableau.com/app/profile/franco.jarc/viz/Leicester20152016_17957953550250/Dashboard1)**
+
+Permite comparar la evolución de Leicester con cualquier otro equipo, filtrar todos los gráficos por partidos de local o de visitante y ver el detalle de cada partido (rival y resultado) al pasar el mouse.
+
 ---
 
 ## 🎯 Objetivos
@@ -39,6 +45,7 @@ Para responderla se realizó un análisis exploratorio de datos con Python y Pan
 - Pandas
 - Matplotlib
 - Jupyter Notebook
+- Tableau Public
 - Git & GitHub
 
 ---
@@ -57,6 +64,8 @@ Cada registro representa un partido e incluye:
 - Tiros totales y tiros al arco
 - Faltas, córners y tarjetas
 - Cuotas de distintas casas de apuestas
+
+Para el dashboard, la sección 10 del notebook exporta `data/processed/team_matches.csv`: una fila por equipo por partido (760 filas), con los puntos, los puntos esperados según Bet365 y la posición final ya calculados y validados en Python. Tableau solo agrega y visualiza esos datos.
 
 ---
 
